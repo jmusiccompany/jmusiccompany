@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>제이뮤직컴퍼니</title>
-<meta name="description" content="제이뮤직컴퍼니 트로트 작사 클래스 · 온라인 Zoom 실시간 수업 · 주식회사 레지스탕스뮤직">
+<meta name="description" content="제이뮤직컴퍼니 트로트 작사 클래스 · 온라인 Zoom 실시간 수업 · 주식회사 제이뮤직그린">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Gowun+Batang&family=IBM+Plex+Mono:wght@400;500&family=Noto+Sans+KR:wght@400;500;700;800&display=swap" rel="stylesheet">
@@ -119,6 +119,14 @@ dl.info dd { font-weight: 500; font-variant-numeric: tabular-nums; }
 .btn-dark { align-self: flex-start; display: inline-flex; gap: 18px; align-items: center; background: var(--ink); color: var(--paper); text-decoration: none; padding: 13px 22px; font-size: 14px; font-weight: 500; border-radius: 2px; }
 .btn-green { display: inline-flex; gap: 40px; align-items: center; background: var(--green-soft); color: var(--forest); text-decoration: none; padding: 14px 22px; font-size: 14px; font-weight: 700; border-radius: 2px; }
 
+.plans { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+.plan { background: var(--paper); border: 1px solid var(--line); border-radius: 4px; padding: 20px; display: flex; flex-direction: column; }
+.plan h4 { margin: 0; font-size: 16px; }
+.plan p { margin: 0 0 16px; color: var(--sub); font-size: 14.5px; }
+.plan .price { margin: 4px 0 2px; color: var(--ink); font-size: 24px; font-weight: 800; letter-spacing: -0.6px; font-variant-numeric: tabular-nums; }
+.plan .btn-dark { align-self: stretch; justify-content: center; margin-top: auto; padding: 13px 10px; }
+.plan-note { margin: 0; color: var(--sub); font-size: 14px; }
+
 /* contact */
 .contact-grid { display: grid; grid-template-columns: 1.2fr 1fr; gap: 40px; align-items: start; }
 .contact-list { border-left: 1px solid var(--line); padding-left: 32px; display: grid; gap: 20px; }
@@ -134,6 +142,9 @@ footer .f-brand span { font-family: var(--sans); font-weight: 700; letter-spacin
 footer .totop { width: 36px; height: 36px; border: 1px solid var(--forest-sub); border-radius: 50%; display: grid; place-items: center; text-decoration: none; color: #eef1ec; }
 footer p { margin: 0; }
 footer .sep { color: var(--forest-line); padding: 0 10px; }
+footer .f-links { display: flex; flex-wrap: wrap; gap: 6px 22px; margin-bottom: 16px; }
+footer .f-links a { color: #eef1ec; text-decoration: none; }
+footer .f-links a:hover { text-decoration: underline; }
 footer .copy { margin-top: 18px; font-family: var(--mono); font-size: 11px; letter-spacing: 1px; }
 
 @media (max-width: 880px) {
@@ -153,6 +164,7 @@ footer .copy { margin-top: 18px; font-family: var(--mono); font-size: 11px; lett
 @media (max-width: 420px) {
   .wrap { padding: 0 18px; }
   .pill { padding: 8px 14px; }
+  .plans { grid-template-columns: 1fr; }
   dl.info { grid-template-columns: 1fr; }
   dl.info dt { border-bottom: none; padding-bottom: 0; }
   dl.info dd { padding-top: 2px; }
@@ -267,11 +279,27 @@ footer .copy { margin-top: 18px; font-family: var(--mono); font-size: 11px; lett
           <h3>트로트 작사 클래스 기초반</h3>
           <dl class="info">
             <dt>수업 방식</dt><dd>온라인 Zoom 실시간 수업 (어디서든 참여 가능)</dd>
-            <dt>수강료</dt><dd>월 40만 원 / 3개월 선납 110만 원</dd>
-            <dt>오리엔테이션</dt><dd>12월 10일 (목) 시립광진청소년센터 소극장</dd>
-            <dt>신청 방법</dt><dd>카카오톡 채널 ‘제이뮤직컴퍼니’로 문의</dd>
+            <dt>수업 기간</dt><dd>12주, 매주 1회 90분 (총 12회)</dd>
+            <dt>오리엔테이션</dt><dd>2027년 1월 7일 (목) 저녁 7시, 온라인 Zoom (무료)</dd>
+            <dt>신청 방법</dt><dd>아래에서 수강권을 고르면 카카오톡 채널로 연결됩니다</dd>
           </dl>
-          <a class="btn-dark" href="https://pf.kakao.com/_nnhvX" target="_blank" rel="noopener">수강 문의하기 <span aria-hidden="true">↗</span></a>
+          <div class="plans">
+            <div class="plan">
+              <h4>월 수강권</h4>
+              <p class="price">400,000원</p>
+              <p>1개월 과정, 수업 4회</p>
+              <!-- 카드결제가 열리면 href를 결제 링크로 바꾸세요 -->
+              <a class="btn-dark" href="https://pf.kakao.com/_nnhvX" target="_blank" rel="noopener">월 수강권 신청하기</a>
+            </div>
+            <div class="plan">
+              <h4>3개월 선납 수강권</h4>
+              <p class="price">1,100,000원</p>
+              <p>3개월 전체 과정, 수업 12회</p>
+              <!-- 카드결제가 열리면 href를 결제 링크로 바꾸세요 -->
+              <a class="btn-dark" href="https://pf.kakao.com/_nnhvX" target="_blank" rel="noopener">선납 수강권 신청하기</a>
+            </div>
+          </div>
+          <p class="plan-note">신청 전에 <a href="refund.html">환불 정책</a>과 <a href="terms.html">이용약관</a>을 확인해 주세요.</p>
         </div>
       </div>
     </div>
@@ -303,10 +331,13 @@ footer .copy { margin-top: 18px; font-family: var(--mono); font-size: 11px; lett
       <div class="f-brand">J. MUSIC COMPANY<span>제이뮤직컴퍼니</span></div>
       <a class="totop" href="#top" aria-label="맨 위로">↑</a>
     </div>
-    <p><span>상호: 주식회사 레지스탕스뮤직</span><span class="sep">|</span><span>대표이사: 안정민</span><span class="sep">|</span><span>사업자등록번호: 380-88-03371</span></p>
-    <p><span>주소: 서울특별시 광진구 광나루로56길 85, 5층 비007-21 (구의동, 테크노-마트21)</span></p>
-    <p><span>전화: 010-9140-9861</span><span class="sep">|</span><span>이메일: yayaahn98@gmail.com</span></p>
-    <p class="copy">© 주식회사 레지스탕스뮤직. All rights reserved.</p>
+    <p class="f-links"><a href="terms.html">이용약관</a><a href="privacy.html"><b>개인정보처리방침</b></a><a href="refund.html">환불 정책</a></p>
+    <p><span>상호: 주식회사 제이뮤직그린</span><span class="sep">|</span><span>대표자: 안정민</span><span class="sep">|</span><span>사업자등록번호: 380-88-03371</span></p>
+    <!-- 통신판매업 신고 후 번호를 넣고 아래 줄의 주석을 푸세요 -->
+    <!-- <p><span>통신판매업 신고번호: 제0000-서울광진-0000호</span><span class="sep">|</span><a href="https://www.ftc.go.kr/bizCommPop.do?wrkr_no=3808803371" target="_blank" rel="noopener">사업자정보 확인</a></p> -->
+    <p><span>주소: 서울특별시 광진구 광나루로56길 85, 5층 비007-21호(구의동, 테크노-마트21)</span></p>
+    <p><span>전화: 010-9140-9861</span><span class="sep">|</span><span>이메일: yayaahn98@gmail.com</span><span class="sep">|</span><span>호스팅 제공: GitHub, Inc.</span></p>
+    <p class="copy">© 주식회사 제이뮤직그린. All rights reserved.</p>
   </div>
 </footer>
 
